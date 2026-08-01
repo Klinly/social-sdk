@@ -1,0 +1,76 @@
+{
+  "name": "social-sdk",
+  "version": "0.1.0",
+  "description": "The Stripe of Social APIs \u2014 open-source TypeScript SDK for X, Bluesky, Instagram, Facebook, and more. Bring your own credentials.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Klinly",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/klinly/social-sdk.git"
+  },
+  "homepage": "https://github.com/klinly/social-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/klinly/social-sdk/issues"
+  },
+  "keywords": [
+    "social",
+    "sdk",
+    "oauth",
+    "twitter",
+    "x",
+    "bluesky",
+    "instagram",
+    "facebook",
+    "typescript",
+    "publishing"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "social-sdk": "./bin/social-sdk.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@social-sdk/cli": "workspace:*",
+    "@social-sdk/core": "workspace:*",
+    "@social-sdk/mock-provider": "workspace:*",
+    "@social-sdk/oauth": "workspace:*",
+    "@social-sdk/types": "workspace:*",
+    "@social-sdk/utils": "workspace:*",
+    "@social-sdk/bluesky": "workspace:*",
+    "@social-sdk/facebook": "workspace:*",
+    "@social-sdk/instagram": "workspace:*",
+    "@social-sdk/x": "workspace:*"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

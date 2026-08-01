@@ -1,0 +1,12 @@
+# Next.js
+.next
+out
+
+# deps
+node_modules
+
+# misc
+*.tsbuildinfo
+
+# Ask board submissions (local / runtime)
+data/questions.json

@@ -1,0 +1,48 @@
+{
+  "name": "@social-sdk/bluesky",
+  "version": "0.1.0",
+  "description": "Bluesky (AT Protocol) provider for social-sdk \u2014 session auth, posts, media upload",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@social-sdk/oauth": "workspace:*",
+    "@social-sdk/types": "workspace:*",
+    "@social-sdk/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/klinly/social-sdk.git"
+  },
+  "homepage": "https://github.com/klinly/social-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/klinly/social-sdk/issues"
+  }
+}

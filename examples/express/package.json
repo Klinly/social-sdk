@@ -1,0 +1,27 @@
+{
+  "name": "social-sdk-example-express",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Minimal Express example for social-sdk (mock provider)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@social-sdk/core": "workspace:*",
+    "@social-sdk/mock-provider": "workspace:*",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

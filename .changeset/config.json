@@ -1,0 +1,25 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.0.0/schema.json",
+  "changelog": "@changesets/cli/changelog",
+  "commit": false,
+  "fixed": [],
+  "linked": [
+    [
+      "social-sdk",
+      "@social-sdk/core",
+      "@social-sdk/oauth",
+      "@social-sdk/types",
+      "@social-sdk/utils",
+      "@social-sdk/mock-provider",
+      "@social-sdk/cli",
+      "@social-sdk/x",
+      "@social-sdk/bluesky",
+      "@social-sdk/instagram",
+      "@social-sdk/facebook"
+    ]
+  ],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "ignore": []
+}
