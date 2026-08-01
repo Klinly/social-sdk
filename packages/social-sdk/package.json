@@ -1,7 +1,7 @@
 {
   "name": "social-sdk",
-  "version": "0.1.0",
-  "description": "The Stripe of Social APIs \u2014 open-source TypeScript SDK for X, Bluesky, Instagram, Facebook, and more. Bring your own credentials.",
+  "version": "1.0.0",
+  "description": "The Stripe of Social APIs — open-source TypeScript SDK for X, Bluesky, Instagram, Facebook, and more. Bring your own credentials.",
   "type": "module",
   "license": "MIT",
   "author": "Klinly",

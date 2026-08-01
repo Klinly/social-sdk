@@ -1,6 +1,6 @@
 {
   "name": "@social-sdk/instagram",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Instagram Graph API provider for social-sdk",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "@social-sdk/facebook",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Facebook Pages API provider for social-sdk",
   "type": "module",
   "license": "MIT",

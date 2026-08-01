@@ -1,7 +1,7 @@
 {
   "name": "@social-sdk/x",
-  "version": "0.1.0",
-  "description": "X (Twitter) provider for social-sdk \u2014 OAuth 2.0 PKCE, tweet publish, media upload, delete",
+  "version": "1.0.0",
+  "description": "X (Twitter) provider for social-sdk — OAuth 2.0 PKCE, tweet publish, media upload, delete",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,

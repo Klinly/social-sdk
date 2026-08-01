@@ -1,7 +1,7 @@
 {
   "name": "@social-sdk/bluesky",
-  "version": "0.1.0",
-  "description": "Bluesky (AT Protocol) provider for social-sdk \u2014 session auth, posts, media upload",
+  "version": "1.0.0",
+  "description": "Bluesky (AT Protocol) provider for social-sdk — session auth, posts, media upload",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,

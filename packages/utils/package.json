@@ -1,7 +1,7 @@
 {
   "name": "@social-sdk/utils",
-  "version": "0.1.0",
-  "description": "Shared utilities for social-sdk \u2014 HTTP, retry, logging, storage adapters",
+  "version": "1.0.0",
+  "description": "Shared utilities for social-sdk — HTTP, retry, logging, storage adapters",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,

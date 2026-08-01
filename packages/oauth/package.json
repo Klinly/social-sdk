@@ -1,6 +1,6 @@
 {
   "name": "@social-sdk/oauth",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "OAuth 2.0 helpers with PKCE, state validation, and token refresh for social-sdk",
   "type": "module",
   "license": "MIT",

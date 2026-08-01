@@ -1,7 +1,7 @@
 {
   "name": "@social-sdk/core",
-  "version": "0.1.0",
-  "description": "Core social-sdk \u2014 unified OAuth, publishing, and capability discovery",
+  "version": "1.0.0",
+  "description": "Core social-sdk — unified OAuth, publishing, and capability discovery",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,

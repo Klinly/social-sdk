@@ -1,6 +1,6 @@
 {
   "name": "@social-sdk/mock-provider",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Local mock SocialProvider for CI and integration tests",
   "type": "module",
   "license": "MIT",
